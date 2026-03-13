@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio | Kandhula Poojasri Reddy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#1f4e79,#2d6ca3);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:4px solid white;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    background:#163b5c;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 22px;
+}
+
+nav a:hover{
+    background:#0f2a44;
+}
+
+main{
+    max-width:900px;
+    margin:30px auto;
+    padding:0 15px;
+}
+
+section{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+h2{
+    color:#1f4e79;
+    margin-bottom:15px;
+}
+
+.skills{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.skills span{
+    background:#e8eff8;
+    padding:10px 18px;
+    border-radius:20px;
+}
+
+.projects{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project{
+    flex:1 1 260px;
+    background:#f7f9fc;
+    padding:20px;
+    border-radius:10px;
+}
+
+main:has(section:target) section{
+    display:none;
+}
+
+main:has(section:target) section:target{
+    display:block;
+}
+
+footer{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+a{
+    color:#1f4e79;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpg" alt="Profile Image">
+    <h1>Kandhula Poojasri Reddy</h1>
+    <p>First Year B.Tech Computer Science Student</p>
+    <p>KL University, Aziznagar | 2025 – 2029</p>
+</header>
+
+<nav>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a first year B.Tech Computer Science student at KL University, Aziznagar.
+        I am interested in programming and web development and enjoy creating
+        structured and responsive web pages using HTML and CSS.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills & Languages</h2>
+    <div class="skills">
+        <span>C</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Data Structures</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p>Portfolio created using HTML, CSS, and Flexbox.</p>
+        </div>
+        <div class="project">
+            <h3>Student Information Page</h3>
+            <p>Static webpage displaying student details.</p>
+        </div>
+        <div class="project">
+            <h3>Login Form Design</h3>
+            <p>Simple login form layout using HTML and CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p><strong>B.Tech in Computer Science</strong></p>
+    <p>KL University, Aziznagar</p>
+    <p>2025 – 2029</p>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <p>Responsive Web Design – FreeCodeCamp</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:poojasrikandhula@gmail.com">poojasrikandhula@gmail.com</a></p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/pooja-sri-648669372" target="_blank">
+            linkedin.com/in/pooja-sri
+        </a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p> 2026 Kandhula Poojasri Reddy | Student Portfolio</p>
+</footer>
+
+</body>
+</html>
